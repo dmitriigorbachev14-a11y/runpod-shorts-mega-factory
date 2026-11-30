@@ -1,0 +1,154 @@
+name: render
+
+# Облачный рендер вертикальных роликов (1080x1920@30) на бесплатном Linux-раннере.
+# Медиа лежат в 03_remotion/public и коммитятся в репозиторий (56 МБ),
+# поэтому рендер работает без внешних архивов. Если public станет большим —
+# уберите его из git и передайте ссылку через MEDIA_URL (см. input media_url).
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: "Remotion composition ID (TalkingHeadShort, GlmShort, ReelsFactory, KineticShort...)"
+        type: string
+        required: false
+        default: TalkingHeadShort
+      crf:
+        description: "H.264 CRF (18-28, меньше = лучше качество)"
+        type: string
+        required: false
+        default: "23"
+      gl:
+        description: "OpenGL renderer (swangle - софтверный, для раннера без GPU)"
+        type: choice
+        required: false
+        default: swangle
+        options:
+          - swangle
+          - angle
+          - egl
+      media_url:
+        description: "URL архива с media (переопределяет MEDIA_URL; обычно не нужен)"
+        type: string
+        required: false
+        default: ""
+  push:
+    branches:
+      - render
+    paths:
+      - "props.json"
+      - "03_remotion/src/data/**"
+      - "03_remotion/public/**"
+      - "03_remotion/src/**"
+      - "03_remotion/package-lock.json"
+      - ".github/workflows/render.yml"
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: 03_remotion
+    env:
+      COMPOSITION: ${{ github.event.inputs.composition || 'TalkingHeadShort' }}
+      CRF: ${{ github.event.inputs.crf || '23' }}
+      GL: ${{ github.event.inputs.gl || 'swangle' }}
+      MEDIA_URL: ${{ github.event.inputs.media_url || vars.MEDIA_URL }}
+      MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node.js + кэш npm
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: 03_remotion/package-lock.json
+
+      - name: Системные зависимости Chromium
+        working-directory: .
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          # На Ubuntu 24.04 часть библиотек переименована в *t64 — ставим с фолбэком.
+          for pkg in libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 \
+                     libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 \
+                     libxrandr2 libgbm1 libasound2 libpango-1.0-0 libcairo2; do
+            sudo apt-get install -y --no-install-recommends "$pkg" \
+              || sudo apt-get install -y --no-install-recommends "${pkg}t64" \
+              || echo "::warning::не установилось: $pkg"
+          done
+
+      - name: npm ci
+        run: npm ci
+
+      - name: Кэш браузера Remotion
+        uses: actions/cache@v4
+        with:
+          path: 03_remotion/node_modules/.remotion
+          key: remotion-browser-${{ runner.os }}-${{ hashFiles('03_remotion/package-lock.json') }}
+
+      - name: Скачать Chromium (если нет в кэше)
+        run: npx remotion browser ensure
+
+      - name: Скачать media-pack (опционально)
+        if: ${{ (github.event.inputs.media_url || vars.MEDIA_URL) != '' }}
+        working-directory: .
+        run: |
+          mkdir -p 03_remotion/public
+          echo "Качаю $MEDIA_URL"
+          curl_args=(-fL --retry 3 --retry-delay 2 -o /tmp/media-pack)
+          if [ -n "$MEDIA_TOKEN" ]; then
+            curl_args+=(-H "Authorization: Bearer $MEDIA_TOKEN")
+          fi
+          curl "${curl_args[@]}" "$MEDIA_URL"
+          case "$MEDIA_URL" in
+            *.zip) unzip -q -o /tmp/media-pack -d 03_remotion/public ;;
+            *)     tar -xzf /tmp/media-pack -C 03_remotion/public ;;
+          esac
+          rm -f /tmp/media-pack
+
+      - name: Проверка медиа
+        working-directory: .
+        run: node scripts/check-cloud-media.mjs --public=03_remotion/public --refs-from=03_remotion/src/data/talking.json
+
+      - name: Рендер
+        run: |
+          mkdir -p ../out
+          npx remotion render "$COMPOSITION" ../out/video_raw.mp4 \
+            --concurrency=4 \
+            --gl="$GL" \
+            --crf="$CRF" \
+            --codec=h264 \
+            --pixel-format=yuv420p \
+            --audio-codec=aac \
+            --audio-bitrate=192k \
+            --overwrite
+
+      - name: Громкость -14 LUFS + faststart
+        run: |
+          ffmpeg -y -hide_banner -loglevel error -i ../out/video_raw.mp4 \
+            -map 0:v:0 -map 0:a:0? \
+            -c:v copy -c:a aac -b:a 192k -ar 48000 -ac 2 \
+            -af "loudnorm=I=-14:TP=-1.5:LRA=11" \
+            -movflags +faststart ../out/video.mp4 \
+            || { echo "::warning::loudnorm не сработал — оставляю исходный звук"; cp ../out/video_raw.mp4 ../out/video.mp4; }
+          ffprobe -v error -show_entries format=duration,size -of default=nw=1 ../out/video.mp4
+
+      - name: Выгрузить видео
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ github.run_number }}
+          path: out/video.mp4
+          retention-days: 7
+          compression-level: 0
+          if-no-files-found: error

@@ -1,0 +1,6 @@
+openai>=1.40.0
+python-dotenv>=1.0.1
+# Локальный фолбэк расшифровки (scripts/words.py --engine local).
+# av держим на 13.x: в av>=15 убрали аргумент metadata_errors, на котором падает faster-whisper.
+faster-whisper==1.2.1
+av==13.1.0

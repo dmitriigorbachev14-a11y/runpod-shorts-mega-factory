@@ -1,0 +1,588 @@
+{
+  "source": "assets/talking/63eb6fa40194cdc7baf5/presenter-b.mp4",
+  "segments": [
+    {
+      "src": "assets/talking/63eb6fa40194cdc7baf5/presenter-b.mp4",
+      "start": 0.02,
+      "end": 6.2
+    },
+    {
+      "src": "assets/talking/63eb6fa40194cdc7baf5/presenter-b.mp4",
+      "start": 6.82,
+      "end": 15.52
+    },
+    {
+      "src": "assets/talking/bd0923e44314ffc4e3f2/presenter-a.mp4",
+      "start": 0.92,
+      "end": 4.18
+    },
+    {
+      "src": "assets/talking/bd0923e44314ffc4e3f2/presenter-a.mp4",
+      "start": 5.16,
+      "end": 9
+    },
+    {
+      "src": "assets/talking/bd0923e44314ffc4e3f2/presenter-a.mp4",
+      "start": 9.06,
+      "end": 14.78
+    }
+  ],
+  "words": [
+    {
+      "text": "Думаешь",
+      "start": 0,
+      "end": 0.54
+    },
+    {
+      "text": "нейросеть",
+      "start": 0.54,
+      "end": 1.04,
+      "emphasis": true,
+      "breakAfter": true
+    },
+    {
+      "text": "печатает",
+      "start": 1.04,
+      "end": 1.56
+    },
+    {
+      "text": "картины",
+      "start": 1.56,
+      "end": 2.04,
+      "breakAfter": true
+    },
+    {
+      "text": "и",
+      "start": 2.04,
+      "end": 2.18
+    },
+    {
+      "text": "деньги",
+      "start": 2.18,
+      "end": 2.4,
+      "emphasis": true,
+      "breakAfter": true
+    },
+    {
+      "text": "сами",
+      "start": 2.4,
+      "end": 2.7
+    },
+    {
+      "text": "падают?",
+      "start": 2.7,
+      "end": 3.36,
+      "breakAfter": true
+    },
+    {
+      "text": "Нет.",
+      "start": 3.36,
+      "end": 3.88,
+      "emphasis": true
+    },
+    {
+      "text": "Арт",
+      "start": 3.88,
+      "end": 4.22,
+      "breakAfter": true
+    },
+    {
+      "text": "без",
+      "start": 4.22,
+      "end": 4.38
+    },
+    {
+      "text": "запроса",
+      "start": 4.38,
+      "end": 4.88,
+      "breakAfter": true
+    },
+    {
+      "text": "это",
+      "start": 4.88,
+      "end": 5.02
+    },
+    {
+      "text": "красивый",
+      "start": 5.02,
+      "end": 5.48,
+      "breakAfter": true
+    },
+    {
+      "text": "мусор.",
+      "start": 5.48,
+      "end": 6.18,
+      "emphasis": true,
+      "breakAfter": true
+    },
+    {
+      "text": "Не",
+      "start": 6.18,
+      "end": 6.22
+    },
+    {
+      "text": "красиво,",
+      "start": 6.22,
+      "end": 6.82,
+      "breakAfter": true
+    },
+    {
+      "text": "а",
+      "start": 6.82,
+      "end": 6.86
+    },
+    {
+      "text": "точечно.",
+      "start": 6.86,
+      "end": 7.54,
+      "emphasis": true,
+      "breakAfter": true
+    },
+    {
+      "text": "Сканди",
+      "start": 7.54,
+      "end": 8.22
+    },
+    {
+      "text": "на",
+      "start": 8.22,
+      "end": 8.38,
+      "breakAfter": true
+    },
+    {
+      "text": "кухню,",
+      "start": 8.38,
+      "end": 9.16
+    },
+    {
+      "text": "ботаника",
+      "start": 9.16,
+      "end": 9.68,
+      "breakAfter": true
+    },
+    {
+      "text": "в",
+      "start": 9.68,
+      "end": 9.76
+    },
+    {
+      "text": "спальню,",
+      "start": 9.76,
+      "end": 10.5,
+      "breakAfter": true
+    },
+    {
+      "text": "детские",
+      "start": 10.5,
+      "end": 10.86
+    },
+    {
+      "text": "метрики.",
+      "start": 10.86,
+      "end": 11.62,
+      "breakAfter": true
+    },
+    {
+      "text": "Продаешь",
+      "start": 11.62,
+      "end": 12.28
+    },
+    {
+      "text": "не",
+      "start": 12.28,
+      "end": 12.48,
+      "breakAfter": true
+    },
+    {
+      "text": "пиксели,",
+      "start": 12.48,
+      "end": 13.16
+    },
+    {
+      "text": "продаешь",
+      "start": 13.16,
+      "end": 13.76,
+      "breakAfter": true
+    },
+    {
+      "text": "интерьерные",
+      "start": 13.76,
+      "end": 14.74,
+      "emphasis": true
+    },
+    {
+      "text": "решения.",
+      "start": 14.74,
+      "end": 14.88,
+      "breakAfter": true
+    },
+    {
+      "text": "Генерируй",
+      "start": 14.88,
+      "end": 15.46
+    },
+    {
+      "text": "10,",
+      "start": 15.46,
+      "end": 15.92,
+      "breakAfter": true
+    },
+    {
+      "text": "оставляй",
+      "start": 15.92,
+      "end": 16.4
+    },
+    {
+      "text": "3,",
+      "start": 16.4,
+      "end": 16.76,
+      "breakAfter": true
+    },
+    {
+      "text": "маркетплейсы",
+      "start": 16.76,
+      "end": 17.36
+    },
+    {
+      "text": "любят",
+      "start": 17.36,
+      "end": 17.64,
+      "breakAfter": true
+    },
+    {
+      "text": "триптихи",
+      "start": 17.64,
+      "end": 18.14,
+      "emphasis": true,
+      "breakAfter": true
+    },
+    {
+      "text": "Печать",
+      "start": 18.14,
+      "end": 18.36
+    },
+    {
+      "text": "в",
+      "start": 18.36,
+      "end": 18.5,
+      "breakAfter": true
+    },
+    {
+      "text": "типографии,",
+      "start": 18.5,
+      "end": 19.14
+    },
+    {
+      "text": "сочный",
+      "start": 19.14,
+      "end": 19.48,
+      "breakAfter": true
+    },
+    {
+      "text": "макап",
+      "start": 19.48,
+      "end": 19.8
+    },
+    {
+      "text": "и",
+      "start": 19.8,
+      "end": 20.02,
+      "breakAfter": true
+    },
+    {
+      "text": "вазон",
+      "start": 20.02,
+      "end": 20.3
+    },
+    {
+      "text": "с",
+      "start": 20.3,
+      "end": 20.46,
+      "breakAfter": true
+    },
+    {
+      "text": "Вайлдберрис",
+      "start": 20.46,
+      "end": 20.86
+    },
+    {
+      "text": "Тестируй",
+      "start": 20.88,
+      "end": 21.58,
+      "breakAfter": true
+    },
+    {
+      "text": "клики",
+      "start": 21.58,
+      "end": 21.98,
+      "breakAfter": true
+    },
+    {
+      "text": "Не",
+      "start": 21.98,
+      "end": 22.44
+    },
+    {
+      "text": "берут?",
+      "start": 22.44,
+      "end": 22.88,
+      "breakAfter": true
+    },
+    {
+      "text": "Меняй",
+      "start": 22.88,
+      "end": 23.44
+    },
+    {
+      "text": "стиль,",
+      "start": 23.44,
+      "end": 24.1,
+      "breakAfter": true
+    },
+    {
+      "text": "а",
+      "start": 24.1,
+      "end": 24.26
+    },
+    {
+      "text": "не",
+      "start": 24.26,
+      "end": 24.3,
+      "breakAfter": true
+    },
+    {
+      "text": "жди",
+      "start": 24.3,
+      "end": 24.52
+    },
+    {
+      "text": "чудо",
+      "start": 24.52,
+      "end": 24.9,
+      "emphasis": true,
+      "breakAfter": true
+    },
+    {
+      "text": "Продается",
+      "start": 24.94,
+      "end": 25.66
+    },
+    {
+      "text": "решение",
+      "start": 25.66,
+      "end": 26.12,
+      "breakAfter": true
+    },
+    {
+      "text": "для",
+      "start": 26.12,
+      "end": 26.3
+    },
+    {
+      "text": "стены,",
+      "start": 26.3,
+      "end": 26.86,
+      "emphasis": true,
+      "breakAfter": true
+    },
+    {
+      "text": "а",
+      "start": 26.86,
+      "end": 27.06
+    },
+    {
+      "text": "не",
+      "start": 27.06,
+      "end": 27.08,
+      "breakAfter": true
+    },
+    {
+      "text": "нейросеть",
+      "start": 27.08,
+      "end": 27.7,
+      "emphasis": true,
+      "breakAfter": true
+    }
+  ],
+  "captionTheme": "beast",
+  "primaryColor": "#FFFFFF",
+  "secondaryColor": "#FFE01B",
+  "fontSize": 86,
+  "captionsFrom": 0,
+  "music": {
+    "src": "assets/talking/316ef1ef3f28f9e7aaad/music-long.m4a",
+    "volume": 0.34,
+    "start": 0
+  },
+  "duckTo": 0.08,
+  "broll": [
+    {
+      "src": "assets/talking/bd0923e44314ffc4e3f2/presenter-a.mp4",
+      "at": 3.45,
+      "duration": 2.6,
+      "from": 0.35,
+      "dim": 0.3,
+      "focus": "center"
+    },
+    {
+      "src": "assets/talking/bd0923e44314ffc4e3f2/presenter-a.mp4",
+      "at": 24.9,
+      "duration": 2.8,
+      "from": 1.2,
+      "dim": 0.22,
+      "focus": "center"
+    }
+  ],
+  "motion": {
+    "accent": "#FFD23F",
+    "accent2": "#35F0E8",
+    "cuts": [
+      {
+        "at": 6.18,
+        "kind": "whip",
+        "dir": 1
+      },
+      {
+        "at": 14.88,
+        "kind": "punch"
+      },
+      {
+        "at": 18.14,
+        "kind": "whip",
+        "dir": -1
+      },
+      {
+        "at": 21.98,
+        "kind": "punch"
+      }
+    ],
+    "chapters": [
+      {
+        "at": 0,
+        "end": 6.18,
+        "n": 0,
+        "total": 3,
+        "title": "ЛОВУШКА",
+        "sub": "GPT не печатает деньги",
+        "duration": 1.8
+      },
+      {
+        "at": 6.18,
+        "end": 14.88,
+        "n": 1,
+        "total": 3,
+        "title": "ШАГ 1",
+        "sub": "точный запрос",
+        "duration": 2.2
+      },
+      {
+        "at": 14.88,
+        "end": 18.14,
+        "n": 2,
+        "total": 3,
+        "title": "ШАГ 2",
+        "sub": "отбор и печать",
+        "duration": 2.2
+      },
+      {
+        "at": 18.14,
+        "end": 27.7,
+        "n": 3,
+        "total": 3,
+        "title": "ШАГ 3",
+        "sub": "проверка спроса",
+        "duration": 2.2
+      }
+    ],
+    "hits": [
+      0.54,
+      2.18,
+      3.36,
+      5.48,
+      6.86,
+      13.76,
+      17.64,
+      24.52,
+      26.3,
+      27.08
+    ],
+    "hook": [
+      {
+        "at": 0,
+        "text": "ДЕНЬГИ САМИ?",
+        "style": "slam"
+      },
+      {
+        "at": 3.36,
+        "text": "НЕТ.",
+        "style": "chip"
+      }
+    ],
+    "endCard": {
+      "at": 26.4,
+      "button": "СОХРАНИ"
+    },
+    "beats": {
+      "period": 0.5,
+      "offset": 0,
+      "bar": 2
+    },
+    "sfx": [
+      {
+        "at": 2.18,
+        "kind": "tick",
+        "volume": 0.3
+      },
+      {
+        "at": 3.36,
+        "kind": "hit",
+        "volume": 0.55
+      },
+      {
+        "at": 5.48,
+        "kind": "hit",
+        "volume": 0.45
+      },
+      {
+        "at": 6.18,
+        "kind": "whoosh",
+        "volume": 0.45
+      },
+      {
+        "at": 14.88,
+        "kind": "whoosh",
+        "volume": 0.45
+      },
+      {
+        "at": 18.14,
+        "kind": "whoosh",
+        "volume": 0.4
+      },
+      {
+        "at": 21.98,
+        "kind": "pop",
+        "volume": 0.4
+      },
+      {
+        "at": 26.3,
+        "kind": "hit",
+        "volume": 0.5
+      }
+    ],
+    "vignette": true,
+    "grain": true,
+    "flash": true,
+    "effects": true
+  },
+  "_meta": {
+    "duration": 27.7,
+    "cutPoints": [
+      6.18,
+      14.88,
+      18.14,
+      21.98
+    ],
+    "sourceWords": 72,
+    "keptWords": 66
+  }
+}

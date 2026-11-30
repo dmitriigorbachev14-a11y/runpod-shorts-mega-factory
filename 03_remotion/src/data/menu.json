@@ -1,0 +1,77 @@
+{
+  "title": "ВЫБЕРИ ФОРМАТ",
+  "subtitle": "саморазвитие + ИИ · 1080×1920 · до 60 c",
+  "hint": "выбор: npm run choose -- <номер>",
+  "items": [
+    {
+      "n": 1,
+      "id": "pip",
+      "title": "Picture-in-Picture",
+      "why": "ведущий в окошке + экран нейросети",
+      "img": "menu/pip.jpg"
+    },
+    {
+      "n": 2,
+      "id": "split",
+      "title": "Split Screen",
+      "why": "верх/низ: было — стало, руками — с ИИ",
+      "img": "menu/split.jpg"
+    },
+    {
+      "n": 3,
+      "id": "terminal",
+      "title": "Typewriter / Terminal",
+      "why": "текст печатается сам: промпты, команды",
+      "img": "menu/terminal.jpg"
+    },
+    {
+      "n": 4,
+      "id": "counter",
+      "title": "Number Counter",
+      "why": "цифра набегает: 1% в день = ×37 за год",
+      "img": "menu/counter.jpg"
+    },
+    {
+      "n": 5,
+      "id": "charts",
+      "title": "Animated Charts",
+      "why": "рост навыка, скорость моделей",
+      "img": "menu/charts.jpg"
+    },
+    {
+      "n": 6,
+      "id": "chat",
+      "title": "Chat / Notification",
+      "why": "переписка с ИИ, цифровой шум",
+      "img": "menu/chat.jpg"
+    },
+    {
+      "n": 7,
+      "id": "quote",
+      "title": "Quote / Thesis",
+      "why": "одна мысль на 2–3 секунды",
+      "img": "menu/quote.jpg"
+    },
+    {
+      "n": 8,
+      "id": "kinetic",
+      "title": "Kinetic Hook",
+      "why": "крупные слова в первые 3 секунды",
+      "img": "menu/kinetic.jpg"
+    },
+    {
+      "n": 9,
+      "id": "steps",
+      "title": "Progress / Steps",
+      "why": "«шаг 1 из 3» — структура держит",
+      "img": "menu/steps.jpg"
+    },
+    {
+      "n": 10,
+      "id": "lowerthird",
+      "title": "Lower Third",
+      "why": "плашка с названием сервиса или книги",
+      "img": "menu/lowerthird.jpg"
+    }
+  ]
+}

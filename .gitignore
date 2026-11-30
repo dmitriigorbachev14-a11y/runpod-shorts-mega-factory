@@ -1,0 +1,57 @@
+# секреты
+.env
+
+# node / remotion
+node_modules/
+.cache/
+03_remotion/out/
+03_remotion/build/
+.npm/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# рабочие артефакты (пересоздаются скриптами)
+01_input/*
+!01_input/.gitkeep
+02_work/*
+!02_work/.gitkeep
+05_output/*
+!05_output/.gitkeep
+
+# проекты: в git только project.json
+projects/*/01_input/*
+projects/*/02_work/*
+projects/*/05_output/*
+projects/*/final/*
+projects/*/plan/*
+projects/*/source/*
+!projects/*/01_input/.gitkeep
+!projects/*/02_work/.gitkeep
+!projects/*/05_output/.gitkeep
+
+# системный мусор
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# облачный рендер
+out/
+.remotion/
+
+# вложенные git-репозитории (клоны шаблонов и скиллов)
+04_references/remotion-captions-themes/
+04_references/remotion-templates/
+tools/open-video-use/
+tools/_skill_src/
+
+# пустой scaffold-репозиторий create-video
+03_remotion/.git.create-video-backup/
+
+# локальное состояние агентов
+.video_agent/
+.workbuddy-ai/
+.opencode/
+03_remotion/.agents/

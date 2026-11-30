@@ -1,0 +1,383 @@
+{
+  "template": "BeatCutAd",
+  "props": {
+    "clips": [
+      {
+        "src": "assets/reels/bd82e581a8698e7558b3/arena-3-platform.mp4",
+        "start": 0,
+        "duration": 4.12,
+        "zoom": 1.04,
+        "push": 0.06,
+        "transition": "cut"
+      },
+      {
+        "src": "assets/reels/bd82e581a8698e7558b3/arena-3-platform.mp4",
+        "start": 4.34,
+        "duration": 3.66,
+        "zoom": 1.14,
+        "push": 0.1,
+        "transition": "whip"
+      },
+      {
+        "src": "assets/reels/bd82e581a8698e7558b3/arena-3-platform.mp4",
+        "start": 9.32,
+        "duration": 1.64,
+        "zoom": 1.2,
+        "push": 0.12,
+        "transition": "flash"
+      },
+      {
+        "src": "assets/reels/bd82e581a8698e7558b3/arena-3-platform.mp4",
+        "start": 11.08,
+        "duration": 1.22,
+        "zoom": 1.16,
+        "push": 0.1,
+        "transition": "zoom"
+      },
+      {
+        "src": "assets/reels/bd82e581a8698e7558b3/arena-3-platform.mp4",
+        "start": 12.3,
+        "duration": 2.73,
+        "zoom": 1.06,
+        "tilt": 1.2,
+        "transition": "whip"
+      },
+      {
+        "src": "assets/reels/779fad1d9bc9da708e11/arena-1-video.mp4",
+        "start": 0,
+        "duration": 0.96,
+        "zoom": 1.1,
+        "push": 0.1,
+        "transition": "flash"
+      },
+      {
+        "src": "assets/reels/779fad1d9bc9da708e11/arena-1-video.mp4",
+        "start": 3.32,
+        "duration": 2.78,
+        "zoom": 1.16,
+        "push": 0.1,
+        "transition": "whip"
+      },
+      {
+        "src": "assets/reels/779fad1d9bc9da708e11/arena-1-video.mp4",
+        "start": 6.22,
+        "duration": 2.08,
+        "zoom": 1.08,
+        "transition": "zoom"
+      },
+      {
+        "src": "assets/reels/779fad1d9bc9da708e11/arena-1-video.mp4",
+        "start": 8.3,
+        "duration": 2.4,
+        "zoom": 1.2,
+        "push": 0.12,
+        "transition": "flash"
+      },
+      {
+        "src": "assets/reels/779fad1d9bc9da708e11/arena-1-video.mp4",
+        "start": 11,
+        "duration": 2.34,
+        "zoom": 1.06,
+        "tilt": -1.2,
+        "transition": "whip"
+      },
+      {
+        "src": "assets/reels/5eb903dca0647da5ef76/arena-2-data.mp4",
+        "start": 0,
+        "duration": 2.48,
+        "zoom": 1.06,
+        "transition": "focus"
+      },
+      {
+        "src": "assets/reels/5eb903dca0647da5ef76/arena-2-data.mp4",
+        "start": 2.48,
+        "duration": 2.76,
+        "zoom": 1.16,
+        "push": 0.1,
+        "transition": "whip"
+      },
+      {
+        "src": "assets/reels/5eb903dca0647da5ef76/arena-2-data.mp4",
+        "start": 5.24,
+        "duration": 1.76,
+        "zoom": 1.14,
+        "push": 0.08,
+        "transition": "zoom"
+      },
+      {
+        "src": "assets/reels/5eb903dca0647da5ef76/arena-2-data.mp4",
+        "start": 7,
+        "duration": 2.08,
+        "zoom": 1.06,
+        "transition": "whip"
+      },
+      {
+        "src": "assets/reels/5eb903dca0647da5ef76/arena-2-data.mp4",
+        "start": 9.08,
+        "duration": 2.72,
+        "zoom": 1.2,
+        "push": 0.12,
+        "transition": "flash"
+      },
+      {
+        "src": "assets/reels/5eb903dca0647da5ef76/arena-2-data.mp4",
+        "start": 12.2,
+        "duration": 1.46,
+        "zoom": 1.08,
+        "transition": "zoom"
+      },
+      {
+        "src": "assets/reels/9a7ff215559453cc650a/arena-5-battle.mp4",
+        "start": 0,
+        "duration": 2.12,
+        "zoom": 1.1,
+        "push": 0.1,
+        "transition": "flash"
+      },
+      {
+        "src": "assets/reels/9a7ff215559453cc650a/arena-5-battle.mp4",
+        "start": 2.4,
+        "duration": 2.7,
+        "zoom": 1.18,
+        "push": 0.12,
+        "transition": "whip"
+      },
+      {
+        "src": "assets/reels/9a7ff215559453cc650a/arena-5-battle.mp4",
+        "start": 5.4,
+        "duration": 2.62,
+        "zoom": 1.08,
+        "transition": "zoom"
+      },
+      {
+        "src": "assets/reels/9a7ff215559453cc650a/arena-5-battle.mp4",
+        "start": 8.02,
+        "duration": 1.99,
+        "zoom": 1.16,
+        "push": 0.1,
+        "transition": "flash"
+      },
+      {
+        "src": "assets/reels/27753591b7d72f1fdc30/arena-4-website.mp4",
+        "start": 0.1,
+        "duration": 3.59,
+        "zoom": 1.06,
+        "transition": "focus"
+      },
+      {
+        "src": "assets/reels/27753591b7d72f1fdc30/arena-4-website.mp4",
+        "start": 3.69,
+        "duration": 1.92,
+        "zoom": 1.16,
+        "push": 0.1,
+        "transition": "whip"
+      },
+      {
+        "src": "assets/reels/27753591b7d72f1fdc30/arena-4-website.mp4",
+        "start": 5.73,
+        "duration": 2.34,
+        "zoom": 1.2,
+        "push": 0.12,
+        "transition": "flash"
+      },
+      {
+        "src": "assets/reels/27753591b7d72f1fdc30/arena-4-website.mp4",
+        "start": 8.53,
+        "duration": 2.24,
+        "zoom": 1.08,
+        "transition": "whip"
+      },
+      {
+        "src": "assets/reels/27753591b7d72f1fdc30/arena-4-website.mp4",
+        "start": 11.67,
+        "duration": 2.5,
+        "zoom": 1.12,
+        "push": 0.08,
+        "transition": "zoom"
+      }
+    ],
+    "keepAudio": true,
+    "chapters": [
+      {
+        "at": 0,
+        "n": 1,
+        "total": 5,
+        "label": "АРЕНА: ВСЁ В ОКНЕ",
+        "side": "left",
+        "top": 1100,
+        "duration": 1.8
+      },
+      {
+        "at": 13.37,
+        "n": 2,
+        "total": 5,
+        "label": "ВИДЕОГЕНЕРАТОР",
+        "side": "right",
+        "top": 1100,
+        "duration": 1.8
+      },
+      {
+        "at": 23.93,
+        "n": 3,
+        "total": 5,
+        "label": "WEB SEARCH",
+        "side": "left",
+        "top": 960,
+        "duration": 1.8
+      },
+      {
+        "at": 37.19,
+        "n": 4,
+        "total": 5,
+        "label": "BATTLE MODE",
+        "side": "left",
+        "top": 960,
+        "duration": 1.8
+      },
+      {
+        "at": 46.62,
+        "n": 5,
+        "total": 5,
+        "label": "AGENT MODE",
+        "side": "right",
+        "top": 960,
+        "duration": 1.8
+      }
+    ],
+    "pops": [
+      {
+        "at": 4.3,
+        "duration": 1.5,
+        "lines": [
+          "*БЕСПЛАТНО*"
+        ],
+        "x": 140,
+        "y": 300,
+        "width": 260,
+        "size": 48
+      },
+      {
+        "at": 9.5,
+        "duration": 1.6,
+        "lines": [
+          "*ТОПОВЫЕ* МОДЕЛИ"
+        ],
+        "x": 140,
+        "y": 1200,
+        "width": 620,
+        "size": 60
+      },
+      {
+        "at": 17.3,
+        "duration": 1.5,
+        "lines": [
+          "*БЕЗ РЕНДЕРА*"
+        ],
+        "x": 140,
+        "y": 300,
+        "width": 300,
+        "size": 44
+      },
+      {
+        "at": 30,
+        "duration": 1.5,
+        "lines": [
+          "*2 СЕКУНДЫ*"
+        ],
+        "x": 140,
+        "y": 960,
+        "width": 360,
+        "size": 52
+      },
+      {
+        "at": 42.3,
+        "duration": 1.6,
+        "lines": [
+          "*АНОНИМНО*"
+        ],
+        "x": 300,
+        "y": 960,
+        "width": 480,
+        "size": 56
+      },
+      {
+        "at": 52.3,
+        "duration": 1.5,
+        "lines": [
+          "*1 ПРОМПТ*",
+          "= САЙТ"
+        ],
+        "x": 700,
+        "y": 960,
+        "width": 240,
+        "size": 44
+      }
+    ],
+    "inserts": [
+      {
+        "src": "assets/reels/90da5b2f1aa040a60e0e/insert-drift.png",
+        "at": 14.5,
+        "duration": 2.2,
+        "x": 140,
+        "y": 300,
+        "w": 300,
+        "h": 169
+      },
+      {
+        "src": "assets/reels/a39eef6cf1a6d3156c0d/insert-dashboard.png",
+        "at": 26.6,
+        "duration": 2.2,
+        "x": 140,
+        "y": 960,
+        "w": 360,
+        "h": 203
+      },
+      {
+        "src": "assets/reels/6625fc10cdf2c641642a/insert-gladiators.png",
+        "at": 39.6,
+        "duration": 2.4,
+        "x": 300,
+        "y": 960,
+        "w": 480,
+        "h": 270
+      }
+    ],
+    "endCard": {
+      "lines": [
+        "ПОДПИШИСЬ,",
+        "ЧТОБЫ НЕ ПРОПУСТИТЬ *ЛУЧШЕЕ*"
+      ],
+      "button": "ЗАБРАТЬ ХАЛЯВУ",
+      "duration": 1.4,
+      "bg": "insert-feast.png"
+    },
+    "speech": [
+      [
+        0,
+        59.19
+      ]
+    ],
+    "duckTo": 0.16,
+    "hook": {
+      "lines": [
+        "ХВАТИТ ПЛАТИТЬ ЗА 10 НЕЙРОСЕТЕЙ"
+      ],
+      "band": "top",
+      "size": 64,
+      "duration": 2.6
+    },
+    "brand": {
+      "accent": "#35F0E8",
+      "font": "montserrat",
+      "textStyle": "outline"
+    },
+    "music": {
+      "src": "assets/reels/597360120a430cd635b5/arena-music-loop.mp3",
+      "volume": 0.3
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.3
+    }
+  }
+}

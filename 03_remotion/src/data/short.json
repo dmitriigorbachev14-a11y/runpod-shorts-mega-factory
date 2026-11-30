@@ -1,0 +1,51 @@
+{
+  "theme": {
+    "bg": "#0B0B0F",
+    "fg": "#FFFFFF",
+    "accent": "#FFD23F",
+    "accentText": "#0B0B0F",
+    "font": "Montserrat",
+    "uppercase": true
+  },
+  "handle": "@factory",
+  "footer": "Демо: кинетическая типографика",
+  "highlightStyle": "box",
+  "sfx": true,
+  "sfxVolume": 0.7,
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "3",
+      "text": "приёма, которые держат зрителя до конца",
+      "highlight": "до конца"
+    },
+    {
+      "type": "item",
+      "rank": "01",
+      "title": "Хук в первой секунде",
+      "text": "Обещание результата, а не приветствие."
+    },
+    {
+      "type": "item",
+      "rank": "02",
+      "title": "Одна мысль на кадр",
+      "text": "Два слова крупно лучше десяти мелко."
+    },
+    {
+      "type": "stat",
+      "value": "85",
+      "suffix": "%",
+      "label": "досматривают, если есть субтитры"
+    },
+    {
+      "type": "text",
+      "text": "Тишина между фразами убивает темп",
+      "highlight": "убивает темп"
+    },
+    {
+      "type": "end",
+      "text": "Сохрани, чтобы не забыть",
+      "sub": "Часть 2: монтаж под музыку"
+    }
+  ]
+}

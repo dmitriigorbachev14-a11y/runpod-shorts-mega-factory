@@ -1,0 +1,25 @@
+﻿{
+    "active":  "2026-11-30-kak-gpt",
+    "projects":  [
+                     {
+                         "slug":  "2026-11-24-arena-2",
+                         "title":  "Arena 2",
+                         "createdAt":  "2026-11-27T02:15:16"
+                     },
+                     {
+                         "slug":  "2026-11-25-fri",
+                         "title":  "FRI",
+                         "createdAt":  "2026-11-27T02:15:17"
+                     },
+                     {
+                         "slug":  "2026-11-27-glm",
+                         "title":  "glm",
+                         "createdAt":  "2026-11-27T10:45:57"
+                     },
+                     {
+                         "slug":  "2026-11-30-kak-gpt",
+                         "title":  "Как GPT",
+                         "createdAt":  "2026-11-30T13:24:15"
+                     }
+                 ]
+}

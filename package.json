@@ -1,0 +1,13 @@
+{
+  "name": "runpod-shorts-mega-factory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Фабрика вертикальных видео 1080x1920@30: Remotion + облачный рендер",
+  "scripts": {
+    "render:cloud": "node scripts/render-cloud.mjs",
+    "media:check": "node scripts/check-cloud-media.mjs"
+  },
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  }
+}

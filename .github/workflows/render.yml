@@ -117,8 +117,11 @@ jobs:
       - name: Рендер
         run: |
           mkdir -p ../out
+          CONC=$(nproc 2>/dev/null || echo 2)
+          if [ "$CONC" -gt 4 ]; then CONC=4; fi
+          echo "concurrency=$CONC"
           npx remotion render "$COMPOSITION" ../out/video_raw.mp4 \
-            --concurrency=4 \
+            --concurrency="$CONC" \
             --gl="$GL" \
             --crf="$CRF" \
             --codec=h264 \

@@ -35,13 +35,6 @@ on:
   push:
     branches:
       - render
-    paths:
-      - "props.json"
-      - "03_remotion/src/data/**"
-      - "03_remotion/public/**"
-      - "03_remotion/src/**"
-      - "03_remotion/package-lock.json"
-      - ".github/workflows/render.yml"
 
 concurrency:
   group: render-${{ github.ref }}

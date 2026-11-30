@@ -87,11 +87,18 @@ const webUrl = (() => {
   return match ? `https://github.com/${match[1]}/${match[2]}/actions/workflows/render.yml` : null;
 })();
 
-const hasGh = spawnSync("gh", ["--version"], { stdio: "ignore" }).status === 0;
+const ghExe = [
+  "gh",
+  "C:\\Program Files\\GitHub CLI\\gh.exe",
+  path.join(process.env.LOCALAPPDATA ?? "", "GitHubCLI", "bin", "gh.exe"),
+].find((candidate) => {
+  const probe = spawnSync(candidate, ["--version"], { stdio: "ignore" });
+  return !probe.error && probe.status === 0;
+});
 
-if (hasGh) {
+if (ghExe) {
   console.log("→ gh workflow run render.yml");
-  const code = run("gh", [
+  const code = run(ghExe, [
     "workflow",
     "run",
     "render.yml",

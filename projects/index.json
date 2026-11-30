@@ -1,5 +1,5 @@
 ﻿{
-    "active":  "2026-11-30-kak-gpt",
+    "active":  "2026-12-01-money",
     "projects":  [
                      {
                          "slug":  "2026-11-24-arena-2",
@@ -20,6 +20,11 @@
                          "slug":  "2026-11-30-kak-gpt",
                          "title":  "Как GPT",
                          "createdAt":  "2026-11-30T13:24:15"
+                     },
+                     {
+                         "slug":  "2026-12-01-money",
+                         "title":  "money",
+                         "createdAt":  "2026-12-01T00:39:59"
                      }
                  ]
 }

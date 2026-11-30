@@ -135,13 +135,13 @@ export const EndCardView: React.FC<{ card: EndCard; beat: number }> = ({ card, b
   const title = spring({ frame, fps, from: 0, to: 1, durationInFrames: 14, config: { damping: 11, mass: 0.6, stiffness: 260 } });
   return (
     <>
-      <AbsoluteFill style={{ background: "rgba(4,6,12,0.55)" }} />
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(4,6,12,0.5) 0%, rgba(4,6,12,0.6) 50%, #04060C 72%)" }} />
       <div
         style={{
           position: "absolute",
           left: SAFE_BOX.left,
           width: SAFE_WIDTH,
-          top: 520,
+          top: 620,
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
